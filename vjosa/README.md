@@ -5,4 +5,8 @@ Une série de cartes ont été réalisées ainsi que des traitements statistique
 
 # Cartographies des unités paysagères de la Vjosa (Albanie méridionale)
 
-[![serie_de_cartes_vjosa]
+[![serie_de_cartes_vjosa](vjosa_digit_1937.png)]
+
+[![serie_de_cartes_vjosa](vjosa_digit_1970.png)]
+
+[![serie_de_cartes_vjosa](vjosa_digit_2015.png)]
